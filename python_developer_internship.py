@@ -66,10 +66,10 @@ import psycopg2
 
 try:
     conn = psycopg2.connect(
-        dbname="bincom_db",
-        user="postgres",
-        password="Adebimpe",
-        host="localhost",
+        dbname="database_db",
+        user="user",
+        password="password",
+        host="host",
         port="5432"
     )
     print("Connected successfully!")
@@ -144,5 +144,6 @@ print("Random binary:", binary_str, "Decimal:", decimal_value)
 print("Sum of first 50 Fibonacci numbers:", fib_sum_50)
 print("Recursive search (find 5 in list):", recursive_search([1, 3, 5, 7], 5))
 print("Binary transformation output:", output_seq)
+
 
 
